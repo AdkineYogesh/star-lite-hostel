@@ -1,0 +1,9 @@
+
+{
+  "name": "SHREE HOSTEL Hub",
+  "description": "A professional, mobile-first management hub for SHREE HOSTEL, featuring resident management, room tracking, and an automated communication system.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
